@@ -1,0 +1,20 @@
+# Konfigurace s hesly
+.env
+
+# Virtuální prostředí
+venv/
+
+# Databáze
+*.db
+
+# Logy
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db

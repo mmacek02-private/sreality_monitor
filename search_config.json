@@ -1,0 +1,26 @@
+{
+  "typ_nemovitosti": "pozemky",
+  "typ_nabidky": "prodej",
+  "kategorie": [
+    "bydleni",
+    "zahrady"
+  ],
+  "lokalita": {
+    "nazev": "Pernink",
+    "lat": 50.3936,
+    "lon": 12.7742,
+    "vzdalenost_km": 15,
+    "entity_id": 1275,
+    "typ": "municipality",
+    "region_id": 3
+  },
+  "cena": {
+    "cena_od_kc": 0,
+    "cena_do_kc": 2000000
+  },
+  "vlastnosti_nemovitosti": {
+    "plocha_pozemku_od_m2": 0,
+    "plocha_pozemku_do_m2": 600
+  },
+  "razeni": "nejnovejsi"
+}

@@ -1,0 +1,42 @@
+{
+    "_comment": "Konfigurační soubor hledání - odpovídá formuláři Sreality.cz",
+    "_reference_url": "https://www.sreality.cz/hledani/prodej/pozemky/stavebni-parcely,zahrady?region=Pernink&region-id=1275&region-typ=municipality&vzdalenost=5",
+
+    "typ_nemovitosti": "pozemky",
+    "typ_nabidky": "prodej",
+
+    "kategorie": ["bydleni", "zahrady"],
+
+    "lokalita": {
+        "nazev": "Pernink",
+        "entity_id": 1275,
+        "typ": "municipality",
+        "vzdalenost_km": 15,
+        "lat": 50.3657,
+        "lon": 12.7837,
+        "stat": "Česká republika"
+
+    },
+
+    "vlastnosti_nemovitosti": {
+        "plocha_pozemku_od_m2": 0,
+        "plocha_pozemku_do_m2": 600
+    },
+
+    "cena": {
+        "cena_od_kc": 0,
+        "cena_do_kc": 2000000,
+        "za_m2": false
+    },
+
+    "razeni": "nejnovejsi",
+
+    "_napoveda": {
+        "typ_nemovitosti": "byty | domy | pozemky | komercni | ostatni",
+        "typ_nabidky": "prodej | pronajem | drazby | podily",
+        "kategorie_pozemky": "komercni | bydleni | pole | lesy | louky | zahrady | ostatni | rybniky | sady_vinice",
+        "razeni": "nejnovejsi | nejlevnejsi | nejdrazsi | nejvetsi | nejmensi",
+        "lokalita_typ": "municipality | quarter | region | district | city_part | street",
+        "jak_zjistit_entity_id": "Otevřete Sreality.cz, nastavte filtr a z URL zkopírujte hodnotu region-id"
+    }
+}
